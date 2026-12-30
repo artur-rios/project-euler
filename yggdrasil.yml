@@ -8,11 +8,11 @@
 
 checks:
   lint:                                  # dotnet format --verify-no-changes over the solution: whitespace and code style
-    image: mcr.microsoft.com/dotnet/sdk:10.0.404@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb
+    image: mcr.microsoft.com/dotnet/sdk:10.0.405@sha256:20ea3ff66cb468380b277c332b64cf816a385e44179a11f43fbd9385de4b0f60
     run: ci/lint.sh
 
   build:                                 # restore, build (Release) and run the xunit tests
     # The .NET 10 SDK builds the problems project, the utils and the tests, all net10.0; the tests run on the
     # image's .NET 10 runtime.
-    image: mcr.microsoft.com/dotnet/sdk:10.0.404@sha256:fe0fd4e93bd2fbb47c883b7a6369e5c8d3db8bf01cdc5981f6ee35fbdf3ff4fb
+    image: mcr.microsoft.com/dotnet/sdk:10.0.405@sha256:20ea3ff66cb468380b277c332b64cf816a385e44179a11f43fbd9385de4b0f60
     run: ci/build.sh
